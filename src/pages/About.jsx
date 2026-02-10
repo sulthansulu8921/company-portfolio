@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle, Users, Trophy, Target } from 'lucide-react';
+import { CheckCircle, Lightbulb, Zap, Lock, Handshake } from 'lucide-react';
 import Card from '../components/common/Card';
 
 const fadeInUp = {
@@ -50,24 +50,24 @@ const About = () => {
                     >
                         <div className="grid grid-cols-2 gap-4">
                             <Card variants={fadeInUp} className="text-center py-8 glass-card border-white/5">
-                                <Users className="w-10 h-10 text-accent mx-auto mb-3" />
-                                <h3 className="text-3xl font-bold mb-1">50+</h3>
-                                <p className="text-gray-400 text-sm">Happy Clients</p>
+                                <Lightbulb className="w-10 h-10 text-accent mx-auto mb-3" />
+                                <h3 className="text-3xl font-bold mb-1">Innovation</h3>
+                                <p className="text-gray-400 text-sm">Driving creative solutions</p>
                             </Card>
                             <Card variants={fadeInUp} className="text-center py-8 glass-card border-white/5">
-                                <Trophy className="w-10 h-10 text-accent mx-auto mb-3" />
-                                <h3 className="text-3xl font-bold mb-1">100+</h3>
-                                <p className="text-gray-400 text-sm">Projects Delivered</p>
+                                <Zap className="w-10 h-10 text-accent mx-auto mb-3" />
+                                <h3 className="text-3xl font-bold mb-1">Speed</h3>
+                                <p className="text-gray-400 text-sm">Fast delivery without compromise</p>
                             </Card>
                             <Card variants={fadeInUp} className="text-center py-8 glass-card border-white/5">
-                                <Target className="w-10 h-10 text-accent mx-auto mb-3" />
-                                <h3 className="text-3xl font-bold mb-1">5+</h3>
-                                <p className="text-gray-400 text-sm">Years Experience</p>
+                                <Lock className="w-10 h-10 text-accent mx-auto mb-3" />
+                                <h3 className="text-3xl font-bold mb-1">Security</h3>
+                                <p className="text-gray-400 text-sm">Protecting your data & systems</p>
                             </Card>
                             <Card variants={fadeInUp} className="text-center py-8 glass-card border-white/5">
-                                <CheckCircle className="w-10 h-10 text-accent mx-auto mb-3" />
-                                <h3 className="text-3xl font-bold mb-1">99%</h3>
-                                <p className="text-gray-400 text-sm">Success Rate</p>
+                                <Handshake className="w-10 h-10 text-accent mx-auto mb-3" />
+                                <h3 className="text-3xl font-bold mb-1">Long-term Client Relationships</h3>
+                                <p className="text-gray-400 text-sm">Partnerships built on trust</p>
                             </Card>
                         </div>
                     </motion.div>

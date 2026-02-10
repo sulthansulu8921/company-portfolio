@@ -42,17 +42,17 @@ const Footer = () => {
                     <div>
                         <h4 className="text-lg font-semibold mb-6">Contact Us</h4>
                         <ul className="space-y-4">
-                            <li className="flex items-start space-x-3 text-[var(--text-secondary)]">
-                                <MapPin size={20} className="text-[var(--accent-primary)] shrink-0 mt-1" />
-                                <span>123 Innovation Street,<br />Tech City, TC 90210</span>
-                            </li>
                             <li className="flex items-center space-x-3 text-[var(--text-secondary)]">
                                 <Mail size={20} className="text-[var(--accent-primary)] shrink-0" />
-                                <span>hello@devstart.com</span>
+                                <span>sulthanshafeer714@gmail.com</span>
                             </li>
                             <li className="flex items-center space-x-3 text-[var(--text-secondary)]">
                                 <Phone size={20} className="text-[var(--accent-primary)] shrink-0" />
-                                <span>+1 (555) 123-4567</span>
+                                <span>+91 8921624007</span>
+                            </li>
+                            <li className="flex items-center space-x-3 text-[var(--text-secondary)]">
+                                <Phone size={20} className="text-[var(--accent-primary)] shrink-0" />
+                                <span>+91 9497180892</span>
                             </li>
                         </ul>
                     </div>

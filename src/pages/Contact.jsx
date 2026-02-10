@@ -77,13 +77,6 @@ const Contact = () => {
                             <h3 className="text-2xl font-bold mb-6">Contact Information</h3>
                             <div className="space-y-6">
                                 <div className="flex items-start space-x-4">
-                                    <div className="bg-zinc-800 p-3 rounded-lg text-accent">
-                                        <MapPin size={24} />
-                                    </div>
-                                    <div>
-                                        <h4 className="text-lg font-semibold text-white">Our Office</h4>
-                                        <p className="text-gray-400">123 Innovation Street,<br />Tech City, TC 90210</p>
-                                    </div>
                                 </div>
 
                                 <div className="flex items-start space-x-4">
@@ -102,7 +95,18 @@ const Contact = () => {
                                     </div>
                                     <div>
                                         <h4 className="text-lg font-semibold text-white">Call Us</h4>
-                                        <p className="text-gray-400">+1 (555) 123-4567</p>
+                                        <p className="text-gray-400">+91 8921624007</p>
+                                    </div>
+                                </div>
+
+
+                                <div className="flex items-start space-x-4">
+                                    <div className="bg-zinc-800 p-3 rounded-lg text-accent">
+                                        <Phone size={24} />
+                                    </div>
+                                    <div>
+                                        <h4 className="text-lg font-semibold text-white">Call Us</h4>
+                                        <p className="text-gray-400">+91 9497180892</p>
                                     </div>
                                 </div>
                             </div>
